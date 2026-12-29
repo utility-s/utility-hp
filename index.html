@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>トップ｜株式会社UTILITY</title>
+<meta name="description" content="株式会社UTILITYは研修・貸会議室・人材紹介・コンサルティングで障害福祉の現場を支えます。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><a class="logo" href="index.html"><img src="logo.svg" alt="株式会社UTILITY"></a>
+<nav><a href="training.html">研修事業</a><a href="space.html">貸会議室</a><a href="recruiting-company.html">人材紹介</a><a href="consulting.html">コンサルティング</a><a href="about.html">会社概要</a><a href="contact.html">お問い合わせ</a></nav></header>
+<section class="hero"><div class="slides"><div class="slide on"><img src="hero-symbol-gpt.webp" alt="学びと人と場で、現場を支える。UTILITYの事業を象徴する場面"></div><div class="slide"><img src="hero-real-training.webp" alt="学びの場を、つくる。UT福祉カレッジの研修風景" loading="lazy"></div><div class="slide"><img src="hero-real-space.webp" alt="集まる場を、支える。UTILITY会議室・研修ルームの室内" loading="lazy"></div><div class="slide"><img src="hero-recruiting4.webp" alt="働く人と、現場をつなぐ。人材紹介の面談場面" loading="lazy"></div><div class="slide"><img src="hero-consulting2.webp" alt="組織の課題に、伴走する。コンサルティングの打ち合わせ" loading="lazy"></div></div>
+<div class="hero-headline"><h1>障害福祉の現場を、<br>学びと人と場で支える。</h1>
+<p>研修・貸会議室・人材紹介・コンサルティングの4事業で、福祉事業所の運営を支えます。</p></div>
+<div class="dots"><button class="on" aria-label="スライド1"></button><button class="" aria-label="スライド2"></button><button class="" aria-label="スライド3"></button><button class="" aria-label="スライド4"></button><button class="" aria-label="スライド5"></button></div></section>
+<main>
+<p class="lead">株式会社UTILITYは、社会福祉法人SHIPの関連会社として、障害福祉分野の事業所を支援する会社です。東京都指定の強度行動障害支援者養成研修の運営、拝島の貸会議室、有料職業紹介、医療福祉コンサルティングを通じて、現場の学び・集まる場・人材・組織づくりを支えます。</p>
+<div class="biz">
+<a class="row" href="training.html"><span class="num">01</span><span><h3>研修事業</h3><p>UT福祉カレッジ／東京都指定 強度行動障害支援者養成研修。対面・少人数10名。</p></span><span class="arrow">→</span></a>
+<a class="row" href="space.html"><span class="num">02</span><span><h3>貸会議室</h3><p>拝島駅徒歩1分 UTILITY会議室・研修ルーム。研修・会議・面談に。</p></span><span class="arrow">→</span></a>
+<a class="row" href="recruiting-company.html"><span class="num">03</span><span><h3>人材紹介</h3><p>有料職業紹介事業 許可番号13-ユ-316044。企業向け・求職者向け。</p></span><span class="arrow">→</span></a>
+<a class="row" href="consulting.html"><span class="num">04</span><span><h3>コンサルティング</h3><p>医療福祉コンサルティング。組織の課題に伴走します。</p></span><span class="arrow">→</span></a>
+</div>
+<h2>会社概要</h2>
+<p class="lead">株式会社UTILITY（2023年9月設立）／代表取締役 川口太市／本店 東京都八王子市中野町3004番地26／関連企業 社会福祉法人SHIP</p>
+<p><a href="about.html">会社概要の詳細はこちら</a></p>
+<p class="cta"><a class="btn" href="contact.html">お問い合わせはこちら</a></p></main>
+<script>
+const slides=document.querySelectorAll('.slide'),dots=document.querySelectorAll('.dots button');
+let cur=0,timer=null;
+function show(i){cur=i;slides.forEach((s,j)=>s.classList.toggle('on',j===i));dots.forEach((d,j)=>d.classList.toggle('on',j===i));}
+dots.forEach((d,i)=>d.addEventListener('click',()=>{show(i);restart();}));
+function restart(){if(timer)clearInterval(timer);
+ if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)
+  timer=setInterval(()=>show((cur+1)%slides.length),5000);}
+restart();
+</script>
+<footer>
+<p>株式会社UTILITY</p>
+<p>本店：東京都八王子市中野町3004番地26（3004-26-105）／事業拠点：拝島（UTILITY会議室・研修ルーム）</p>
+<p>お問い合わせは<a href="contact.html">フォーム</a>からお願いします。</p>
+<p><a href="privacy.html">プライバシーポリシー</a>　<a href="disclosure.html">取扱職種の範囲等の明示</a>　<a href="contact.html">お問い合わせ</a></p>
+<p>※本サイトはドラフト（叩き）です。未確認事項はと表示しています。</p>
+</footer></body></html>
