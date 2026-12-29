@@ -20,14 +20,19 @@
 <label>会社・団体名<input name="company"></label>
 <label>メールアドレス<input type="email" name="email" required></label>
 <label>電話番号<input type="tel" name="tel"></label>
+<label style="display:none">ウェブサイト<input name="website" tabindex="-1" autocomplete="off"></label>
 <label>お問い合わせ内容<textarea name="message" rows="6" required></textarea></label>
 <button class="btn" type="submit">送信する</button>
 </form>
 <div id="thanks" hidden><h2>受付が完了しました</h2>
 <p>お問い合わせありがとうございます。担当者よりご連絡します。</p></div>
 <script>
-document.getElementById('contact-form').addEventListener('submit',function(e){
-e.preventDefault();this.hidden=true;document.getElementById('thanks').hidden=false;});
+document.getElementById('contact-form').addEventListener('submit',async function(e){
+e.preventDefault();const btn=this.querySelector('button');btn.disabled=true;btn.textContent='送信中…';
+const data=Object.fromEntries(new FormData(this).entries());
+try{const r=await fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
+if(!r.ok)throw 0;this.hidden=true;document.getElementById('thanks').hidden=false;}
+catch(_){btn.disabled=false;btn.textContent='送信する';alert('送信できませんでした。時間をおいて再度お試しください。');}});
 </script></main>
 <footer>
 <p>株式会社UTILITY</p>
