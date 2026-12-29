@@ -80,3 +80,8 @@ nav a:hover::after{width:100%}
 h2{position:relative;padding-left:18px}
 h2::before{content:"";position:absolute;left:0;top:.25em;width:5px;height:1em;background:var(--gold)}
 @media(prefers-reduced-motion:reduce){.slide img,.page-hero img,.marquee span{animation:none}.reveal{opacity:1;transform:none;transition:none}}
+
+/* PC hero size cap */
+.hero{max-width:1320px;margin:0 auto}
+.slides{max-height:74vh}
+.slide img,.slide video{object-fit:contain;background:var(--ivory)}
