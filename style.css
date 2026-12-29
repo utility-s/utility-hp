@@ -91,3 +91,6 @@ h2::before{content:"";position:absolute;left:0;top:.25em;width:5px;height:1em;ba
 .video-telop .telop-sub{margin-top:10px;font-size:clamp(12px,1.4vw,17px);letter-spacing:.28em;color:#e8dcc0;animation:telopUp 1.2s .7s ease both}
 @keyframes telopUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.video-telop .telop-main,.video-telop .telop-sub{animation:none}}
+
+.video-telop .telop-company{font-family:"Shippori Mincho",serif;font-size:clamp(15px,1.8vw,22px);font-weight:700;letter-spacing:.42em;color:#e8dcc0;margin-bottom:8px;animation:telopUp 1.2s .1s ease both}
+.video-telop .telop-company::after{content:"";display:block;width:64px;height:2px;background:#c9a959;margin-top:10px}
