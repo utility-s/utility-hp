@@ -18,7 +18,7 @@ nav a{margin-left:24px;text-decoration:none;font-size:14px}
 .dots button{width:34px;height:3px;border:0;background:rgba(18,42,78,.3);cursor:pointer}
 .dots button.on{background:var(--navy)}
 .page-hero{position:relative;background:var(--ivory)}
-.page-hero img{width:100%;aspect-ratio:16/6;object-fit:cover;display:block}
+.page-hero img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
 .page-hero-text{position:absolute;left:40px;bottom:28px;background:rgba(248,244,236,.92);padding:14px 24px}
 .page-hero-text h1{margin:0;font-size:32px}
 .en{letter-spacing:.3em;color:var(--gold);font-size:12px}
