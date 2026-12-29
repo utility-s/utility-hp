@@ -85,3 +85,9 @@ h2::before{content:"";position:absolute;left:0;top:.25em;width:5px;height:1em;ba
 .hero{max-width:1320px;margin:0 auto}
 .slides{max-height:74vh}
 .slide img,.slide video{object-fit:contain;background:var(--ivory)}
+/* 動画ヒーローのメッセージテロップ */
+.video-telop{position:absolute;left:0;right:0;bottom:0;z-index:3;padding:64px 6vw 34px;background:linear-gradient(to top,rgba(10,26,52,.82) 0%,rgba(10,26,52,.55) 55%,rgba(10,26,52,0) 100%);color:#fff;pointer-events:none}
+.video-telop .telop-main{font-family:"Shippori Mincho",serif;font-size:clamp(26px,4.2vw,54px);font-weight:700;letter-spacing:.06em;line-height:1.35;text-shadow:0 2px 18px rgba(0,0,0,.45);animation:telopUp 1.2s .3s ease both}
+.video-telop .telop-sub{margin-top:10px;font-size:clamp(12px,1.4vw,17px);letter-spacing:.28em;color:#e8dcc0;animation:telopUp 1.2s .7s ease both}
+@keyframes telopUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.video-telop .telop-main,.video-telop .telop-sub{animation:none}}
