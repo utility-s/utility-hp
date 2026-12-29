@@ -11,7 +11,7 @@ nav{white-space:nowrap}nav a{margin-left:24px;text-decoration:none;font-size:14p
 .slides{position:relative;aspect-ratio:16/9;overflow:hidden}
 .slide{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease}
 .slide.on{opacity:1}
-.slide img{width:100%;height:100%;object-fit:contain;object-position:center}
+.slide img,.slide video{width:100%;height:100%;object-fit:cover;object-position:center}
 .hero-headline{position:absolute;left:40px;bottom:64px;background:rgba(248,244,236,.92);padding:20px 28px;max-width:560px}
 .hero-headline h1{font-size:34px;margin-bottom:8px}
 .dots{position:absolute;bottom:26px;left:40px;display:flex;gap:10px}
