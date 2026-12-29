@@ -13,8 +13,15 @@
 <div class="hero-headline"><h1>障害福祉の現場を、<br>学びと人と場で支える。</h1>
 <p>研修・貸会議室・人材紹介・コンサルティングの4事業で、福祉事業所の運営を支えます。</p></div>
 <div class="dots"><button class="on" aria-label="スライド1"></button><button class="" aria-label="スライド2"></button><button class="" aria-label="スライド3"></button><button class="" aria-label="スライド4"></button><button class="" aria-label="スライド5"></button></div></section>
+<div class="marquee"><span>TRAINING　／　SPACE　／　RECRUITING　／　CONSULTING　／　UTILITY CORPORATION　／　</span><span>TRAINING　／　SPACE　／　RECRUITING　／　CONSULTING　／　UTILITY CORPORATION　／　</span></div>
 <main>
+<p class="big-lead">学びと人と場で、<br>障害福祉の現場を支える。</p>
 <p class="lead">株式会社UTILITYは、社会福祉法人SHIPの関連会社として、障害福祉分野の事業所を支援する会社です。東京都指定の強度行動障害支援者養成研修の運営、拝島の貸会議室、有料職業紹介、医療福祉コンサルティングを通じて、現場の学び・集まる場・人材・組織づくりを支えます。</p>
+<div class="stats">
+<div class="stat"><b>4</b><small>事業（研修・貸会議室・人材紹介・コンサルティング）</small></div>
+<div class="stat"><b>10名</b><small>研修は対面・少人数制</small></div>
+<div class="stat"><b>徒歩1分</b><small>拝島駅から貸会議室まで</small></div>
+<div class="stat"><b>2023</b><small>設立</small></div></div>
 <div class="biz">
 <a class="row" href="training.html"><span class="num">01</span><span><h3>研修事業</h3><p>UT福祉カレッジ／東京都指定 強度行動障害支援者養成研修。対面・少人数10名。</p></span><span class="arrow">→</span></a>
 <a class="row" href="space.html"><span class="num">02</span><span><h3>貸会議室</h3><p>拝島駅徒歩1分 UTILITY会議室・研修ルーム。研修・会議・面談に。</p></span><span class="arrow">→</span></a>
@@ -40,4 +47,8 @@ restart();
 <p>本店：東京都八王子市中野町3004番地26（3004-26-105）／事業拠点：拝島（UTILITY会議室・研修ルーム）</p>
 <p>お問い合わせは<a href="contact.html">フォーム</a>からお願いします。</p>
 <p><a href="privacy.html">プライバシーポリシー</a>　<a href="disclosure.html">取扱職種の範囲等の明示</a>　<a href="contact.html">お問い合わせ</a></p>
-</footer></body></html>
+</footer><script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('main > *, .row').forEach(el=>{el.classList.add('reveal');io.observe(el)});
+</script>
+</body></html>
